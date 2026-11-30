@@ -131,6 +131,11 @@ packages/studio/data/
 !.claude/skills/seam-craft
 !.claude/skills/captions-overlay
 !.claude/skills/oversized-cursor
+# Marketing/advertising skills (tracked in skills-lock.json)
+!.claude/skills/seo-audit
+!.claude/skills/ad-creative
+!.claude/skills/marketing-psychology
+!.claude/skills/cac-roas-benchmark
 
 .agents/*
 !.agents/skills
@@ -142,7 +147,10 @@ packages/studio/data/
 !.agents/skills/seam-craft
 !.agents/skills/captions-overlay
 !.agents/skills/oversized-cursor
-skills-lock.json
+!.agents/skills/seo-audit
+!.agents/skills/ad-creative
+!.agents/skills/marketing-psychology
+!.agents/skills/cac-roas-benchmark
 
 # Skills from other PRs (not managed here)
 skills/hyperframes-animation-map/
